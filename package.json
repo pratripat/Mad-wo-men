@@ -4,14 +4,13 @@
   "description": "Dynamic NFT ticketing system for MAD(wo)MEN hackathon",
   "main": "index.js",
   "scripts": {
-    "test": "hardhat test",
+    "test": "node backend/server-test.js",
     "compile": "hardhat compile",
     "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
     "deploy:local": "hardhat run scripts/deploy.js --network localhost",
     "node": "hardhat node",
     "start": "node backend/server.js",
     "demo": "node backend/server-demo.js",
-    "test": "node backend/server-test.js",
     "dev": "nodemon backend/server.js"
   },
   "keywords": [
@@ -32,12 +31,21 @@
   },
   "dependencies": {
     "@coinbase/wallet-sdk": "^3.6.1",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.2",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
     "ethers": "^6.8.1",
     "express": "^4.18.2",
     "express-rate-limit": "^7.1.0",
     "helmet": "^7.1.0",
-    "mongoose": "^7.6.0"
+    "lucide-react": "^0.542.0",
+    "mongoose": "^7.6.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-qr-code": "^2.0.18",
+    "vite": "^7.1.3"
   }
 }

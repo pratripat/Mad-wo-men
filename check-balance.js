@@ -7,7 +7,7 @@ async function checkBalance() {
       `https://eth-sepolia.g.alchemy.com/v2/${process.env.ALCHEMY_API_KEY}`
     );
     
-    const address = '0xC1318Ccc9CFfd57936d2B2bB43373A56265747c7';
+    const address = '0x5FbDB2315678afecb367f032d93F642f64180aa3';
     const balance = await provider.getBalance(address);
     
     console.log('💰 Wallet Balance Check:');

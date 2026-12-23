@@ -20,7 +20,7 @@ const testData = {
  * Test API endpoints
  */
 async function testAPIEndpoints() {
-  const baseURL = 'http://localhost:3001/api/tickets';
+  const baseURL = 'http://localhost:3002/api/tickets';
   
   console.log('🧪 Testing API Endpoints...\n');
 
